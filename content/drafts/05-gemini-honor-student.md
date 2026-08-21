@@ -49,6 +49,38 @@ PR表記: 不要(商品紹介・アフィリエイトリンクを含まない投
   「……変わってなくない?」
   ```
 
+## 1カット漫画イラスト生成プロンプト
+
+### 日本語プロンプト(Canva等向け)
+
+```
+1カット漫画風のイラスト。図書室や教室のような知的で落ち着いた空間。
+中央にGemini君風の男性キャラ(眼鏡、カーディガンかセーターベスト、
+差し色はブルー/パープル系グラデーション)が、2枚のイーゼル(絵を立てかける台)を
+両手でそれぞれ持ち、得意げな笑顔で差し出している。2枚の絵はほぼ同じ構図・色味に
+見えるように描く(違いがほとんど分からないくらい似せる)。
+右側にユーザー側キャラが、2枚を交互に指差しながら真顔で困惑している。
+コマの上部に吹き出しでセリフスペースを空けておく。
+漫画・コミック風の線画、01・02・03のキャラシリーズと統一感のあるタッチ。
+```
+
+### 英語プロンプト(Midjourney等向け)
+
+```
+Single-panel manga/comic illustration, calm intellectual space like a
+library or classroom. In the center, a Gemini-kun style bishonen character
+(glasses, cardigan or sweater vest, blue/purple gradient accent) proudly
+holding up two easels with paintings, each in one hand, beaming with
+confidence. The two paintings should look nearly identical in composition
+and color, with barely any visible difference. On the right, a user
+character pointing back and forth between the two paintings with a
+deadpan, confused expression. Leave empty speech-bubble space at the top
+for text to be added separately. Manga/comic line art, consistent with the
+character series from drafts 01-03 --ar 4:5 --style anime
+```
+
+※フキダシは空欄で生成し、Canvaでセリフ(上記のセリフ案)を後から文字入れする。
+
 ## イラスト生成プロンプト(単体キャラ用)
 
 ### 日本語プロンプト(Canva等向け)

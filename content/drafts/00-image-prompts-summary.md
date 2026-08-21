@@ -86,6 +86,35 @@ draft 01 --ar 3:4 --style anime
 
 ---
 
+## 03-manga: Claude×ユーザー(1カット漫画・ダメ出しバージョン)
+
+**日本語:**
+```
+1カット漫画風のイラスト。ジムのような清潔感のある空間。
+右側にユーザー側キャラ(20〜30代、資料やノートPCを差し出しながら
+冷や汗をかいているが、どこか信頼している表情)。
+左側にパーソナルトレーナー風の男性キャラ(短めで清潔感のある髪型、
+フィットしたトレーニングウェア、差し色はコーラル/テラコッタ系オレンジ)が、
+クリップボードで資料を指しながら、腕を組んで真顔でダメ出ししているポーズ。
+コマの上部に吹き出しでセリフスペースを空けておく。
+漫画・コミック風の線画、01・02のホストキャラのシリーズと統一感のあるタッチ。
+```
+
+**English:**
+```
+Single-panel manga/comic illustration, clean gym-like space. On the right,
+a user character (20s-30s) holding out a document or laptop, sweating
+nervously but with an underlying trust in their expression. On the left,
+a personal-trainer style bishonen character (short practical hairstyle,
+fitted athletic wear, coral/terracotta orange accent), arms crossed,
+pointing at the document on a clipboard with a deadpan, critical
+expression. Leave empty speech-bubble space at the top for text to be
+added separately. Manga/comic line art, consistent with the host-character
+series from drafts 01-02 --ar 4:5 --style anime
+```
+
+---
+
 ## 04: Claude(ビフォーアフター構成)
 
 **日本語:**
@@ -139,6 +168,36 @@ and the personal-trainer character (draft 03) --ar 3:4 --style anime
 
 ---
 
+## 05-manga: Gemini×ユーザー(1カット漫画・毎回同じ絵バージョン)
+
+**日本語:**
+```
+1カット漫画風のイラスト。図書室や教室のような知的で落ち着いた空間。
+中央にGemini君風の男性キャラ(眼鏡、カーディガンかセーターベスト、
+差し色はブルー/パープル系グラデーション)が、2枚のイーゼル(絵を立てかける台)を
+両手でそれぞれ持ち、得意げな笑顔で差し出している。2枚の絵はほぼ同じ構図・色味に
+見えるように描く(違いがほとんど分からないくらい似せる)。
+右側にユーザー側キャラが、2枚を交互に指差しながら真顔で困惑している。
+コマの上部に吹き出しでセリフスペースを空けておく。
+漫画・コミック風の線画、01・02・03のキャラシリーズと統一感のあるタッチ。
+```
+
+**English:**
+```
+Single-panel manga/comic illustration, calm intellectual space like a
+library or classroom. In the center, a Gemini-kun style bishonen character
+(glasses, cardigan or sweater vest, blue/purple gradient accent) proudly
+holding up two easels with paintings, each in one hand, beaming with
+confidence. The two paintings should look nearly identical in composition
+and color, with barely any visible difference. On the right, a user
+character pointing back and forth between the two paintings with a
+deadpan, confused expression. Leave empty speech-bubble space at the top
+for text to be added separately. Manga/comic line art, consistent with the
+character series from drafts 01-03 --ar 4:5 --style anime
+```
+
+---
+
 ## 06: Genspark(デキるサラリーマンタイプ)
 
 **日本語(単体):**
@@ -162,7 +221,36 @@ host (draft 01), trainer (draft 03), and honor-student (draft 05)
 characters --ar 3:4 --style anime
 ```
 
-※04と同じく、キャラ4人が訪ね歩くクロスオーバー版の構成案あり(06のドラフト参照)。
+## 06-manga: Gensparkクロスオーバー(各キャラを訪ね歩くバージョン)
+
+**日本語:**
+```
+1コマの群像イラスト、複数の小さなシーンを1枚にまとめた構成。
+中央に、デキるビジネスパーソン風の男性キャラ(ネイビースーツ、
+ノートPCとタブレットを両手に抱え、涼しい顔で颯爽と歩いている)。
+その周囲(左右や背景)に小さく:
+・ホスト風の男性キャラ(オールバック、黒スーツ、ティール差し色)と名刺交換している場面
+・パーソナルトレーナー風の男性キャラ(トレーニングウェア、コーラル差し色)から
+  クリップボードの資料を受け取っている場面
+・秀才くん風の男性キャラ(眼鏡、カーディガン、ブルーパープル差し色)から
+  絵を受け取っている場面
+オフィスの廊下のような背景、漫画・コミック風の線画。
+コマの上部に吹き出しでセリフスペースを空けておく。
+```
+
+**English:**
+```
+Single-panel manga/comic ensemble illustration combining several small
+vignettes. In the center, a competent businessman character (navy suit,
+carrying a laptop and tablet, walking confidently with a cool expression).
+Around him, smaller vignettes showing: exchanging business cards with the
+host-club character (slicked hair, black suit, teal accent); receiving a
+clipboard document from the personal-trainer character (athletic wear,
+coral accent); receiving a painting from the honor-student character
+(glasses, cardigan, blue/purple accent). Office hallway background,
+manga/comic line art. Leave empty speech-bubble space at the top for text
+to be added separately --ar 4:5 --style anime
+```
 
 ---
 
@@ -189,6 +277,40 @@ Confident, composed expression with arms crossed. Background features
 multiple monitors, or several smaller "employee" characters who share his
 face each doing a different task (representing subagents). Startup
 operations-room or modern office atmosphere --ar 3:4 --style anime
+```
+
+---
+
+## 07-manga: Claude実業家×ユーザー(1カット漫画・指パッチンバージョン)
+
+**日本語:**
+```
+1カット漫画風のイラスト。スタートアップのオペレーションルームのような
+モニターが並ぶオフィス空間。
+右側にユーザー側キャラが、軽い調子で何かを頼んでいる仕草(片手を挙げている等)。
+中央〜左側に実業家風のClaudeキャラ(03のトレーナーと同じ髪型・顔立ち、
+シャープなスーツ、コーラル/テラコッタのネクタイ)が、指をパチンと鳴らすポーズ。
+その指の動きに合わせて、背景の机に自分と同じ顔をした小さな"部下"キャラが
+一人、ちょうど椅子に座って作業を始めた瞬間が描かれている(部下が今まさに
+出現したような演出)。
+ユーザー側キャラは驚いた表情。
+コマの上部に吹き出しでセリフスペースを空けておく。
+漫画・コミック風の線画、01〜06のキャラシリーズと統一感のあるタッチ。
+```
+
+**English:**
+```
+Single-panel manga/comic illustration, startup operations-room office with
+rows of monitors. On the right, a user character casually making a simple
+request (one hand raised). In the center-left, the entrepreneur/CEO-style
+Claude character (same hairstyle and face as the trainer from draft 03,
+sharp suit, coral/terracotta tie), snapping his fingers. In sync with the
+finger snap, a small "employee" character sharing his exact face is shown
+just sitting down at a desk in the background and immediately starting to
+work, as if he just materialized. The user character has a surprised
+expression. Leave empty speech-bubble space at the top for text to be
+added separately. Manga/comic line art, consistent with the character
+series from drafts 01-06 --ar 4:5 --style anime
 ```
 
 ---

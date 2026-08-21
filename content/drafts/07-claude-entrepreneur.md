@@ -69,6 +69,54 @@ face each doing a different task (representing subagents). Startup
 operations-room or modern office atmosphere --ar 3:4 --style anime
 ```
 
+## 1カット漫画イラスト生成プロンプト
+
+### 日本語プロンプト(Canva等向け)
+
+```
+1カット漫画風のイラスト。スタートアップのオペレーションルームのような
+モニターが並ぶオフィス空間。
+右側にユーザー側キャラが、軽い調子で何かを頼んでいる仕草(片手を挙げている等)。
+中央〜左側に実業家風のClaudeキャラ(03のトレーナーと同じ髪型・顔立ち、
+シャープなスーツ、コーラル/テラコッタのネクタイ)が、指をパチンと鳴らすポーズ。
+その指の動きに合わせて、背景の机に自分と同じ顔をした小さな"部下"キャラが
+一人、ちょうど椅子に座って作業を始めた瞬間が描かれている(部下が今まさに
+出現したような演出)。
+ユーザー側キャラは驚いた表情。
+コマの上部に吹き出しでセリフスペースを空けておく。
+漫画・コミック風の線画、01〜06のキャラシリーズと統一感のあるタッチ。
+```
+
+### 英語プロンプト(Midjourney等向け)
+
+```
+Single-panel manga/comic illustration, startup operations-room office with
+rows of monitors. On the right, a user character casually making a simple
+request (one hand raised). In the center-left, the entrepreneur/CEO-style
+Claude character (same hairstyle and face as the trainer from draft 03,
+sharp suit, coral/terracotta tie), snapping his fingers. In sync with the
+finger snap, a small "employee" character sharing his exact face is shown
+just sitting down at a desk in the background and immediately starting to
+work, as if he just materialized. The user character has a surprised
+expression. Leave empty speech-bubble space at the top for text to be
+added separately. Manga/comic line art, consistent with the character
+series from drafts 01-06 --ar 4:5 --style anime
+```
+
+### セリフ案
+
+```
+ユーザー:「あ、これもついでにお願いできる?」
+
+実業家Claude(指をパチンと鳴らしながら):
+「もちろんです。今、部下を1人増やしました」
+
+(ユーザー、驚愕)
+「え、今の一瞬で!?」
+```
+
+※フキダシは空欄で生成し、Canvaで上記セリフを後から文字入れする。
+
 ## シリーズ展開メモ
 
 - Claude三部作: 03(トレーナー) → 04(ビフォーアフター) → 07(覚醒後・実業家)として連作で見せると効果的

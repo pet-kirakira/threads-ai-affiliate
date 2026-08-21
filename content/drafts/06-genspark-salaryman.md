@@ -60,6 +60,39 @@ PR表記: 不要(商品紹介・アフィリエイトリンクを含まない投
   #Genspark #AI擬人化 #AI軍団
   ```
 
+### クロスオーバー版イラスト生成プロンプト
+
+**日本語プロンプト(Canva等向け):**
+```
+1コマの群像イラスト、複数の小さなシーンを1枚にまとめた構成。
+中央に、デキるビジネスパーソン風の男性キャラ(ネイビースーツ、
+ノートPCとタブレットを両手に抱え、涼しい顔で颯爽と歩いている)。
+その周囲(左右や背景)に小さく:
+・ホスト風の男性キャラ(オールバック、黒スーツ、ティール差し色)と名刺交換している場面
+・パーソナルトレーナー風の男性キャラ(トレーニングウェア、コーラル差し色)から
+  クリップボードの資料を受け取っている場面
+・秀才くん風の男性キャラ(眼鏡、カーディガン、ブルーパープル差し色)から
+  絵を受け取っている場面
+オフィスの廊下のような背景、漫画・コミック風の線画。
+コマの上部に吹き出しでセリフスペースを空けておく。
+```
+
+**英語プロンプト(Midjourney等向け):**
+```
+Single-panel manga/comic ensemble illustration combining several small
+vignettes. In the center, a competent businessman character (navy suit,
+carrying a laptop and tablet, walking confidently with a cool expression).
+Around him, smaller vignettes showing: exchanging business cards with the
+host-club character (slicked hair, black suit, teal accent); receiving a
+clipboard document from the personal-trainer character (athletic wear,
+coral accent); receiving a painting from the honor-student character
+(glasses, cardigan, blue/purple accent). Office hallway background,
+manga/comic line art. Leave empty speech-bubble space at the top for text
+to be added separately --ar 4:5 --style anime
+```
+
+※フキダシは空欄で生成し、Canvaでセリフ(上記のキャプション案の一部等)を後から文字入れする。
+
 ## イラスト生成プロンプト(単体キャラ用)
 
 ### 日本語プロンプト(Canva等向け)

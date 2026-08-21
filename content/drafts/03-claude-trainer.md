@@ -56,6 +56,37 @@ PR表記: 不要(商品紹介・アフィリエイトリンクを含まない投
   「うっ…(でも、的確すぎて何も言い返せない)」
   ```
 
+## 1カット漫画イラスト生成プロンプト
+
+### 日本語プロンプト(Canva等向け)
+
+```
+1カット漫画風のイラスト。ジムのような清潔感のある空間。
+右側にユーザー側キャラ(20〜30代、資料やノートPCを差し出しながら
+冷や汗をかいているが、どこか信頼している表情)。
+左側にパーソナルトレーナー風の男性キャラ(短めで清潔感のある髪型、
+フィットしたトレーニングウェア、差し色はコーラル/テラコッタ系オレンジ)が、
+クリップボードで資料を指しながら、腕を組んで真顔でダメ出ししているポーズ。
+コマの上部に吹き出しでセリフスペースを空けておく。
+漫画・コミック風の線画、01・02のホストキャラのシリーズと統一感のあるタッチ。
+```
+
+### 英語プロンプト(Midjourney等向け)
+
+```
+Single-panel manga/comic illustration, clean gym-like space. On the right,
+a user character (20s-30s) holding out a document or laptop, sweating
+nervously but with an underlying trust in their expression. On the left,
+a personal-trainer style bishonen character (short practical hairstyle,
+fitted athletic wear, coral/terracotta orange accent), arms crossed,
+pointing at the document on a clipboard with a deadpan, critical
+expression. Leave empty speech-bubble space at the top for text to be
+added separately. Manga/comic line art, consistent with the host-character
+series from drafts 01-02 --ar 4:5 --style anime
+```
+
+※フキダシは空欄で生成し、Canvaでセリフ(上記のセリフ案)を後から文字入れする。
+
 ## イラスト生成プロンプト(単体キャラ用)
 
 ### 日本語プロンプト(Canva等向け)
