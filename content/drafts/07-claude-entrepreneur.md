@@ -79,9 +79,12 @@ operations-room or modern office atmosphere --ar 3:4 --style anime
 右側にユーザー側キャラが、軽い調子で何かを頼んでいる仕草(片手を挙げている等)。
 中央〜左側に実業家風のClaudeキャラ(03のトレーナーと同じ髪型・顔立ち、
 シャープなスーツ、コーラル/テラコッタのネクタイ)が、指をパチンと鳴らすポーズ。
-その指の動きに合わせて、背景の机に自分と同じ顔をした小さな"部下"キャラが
-一人、ちょうど椅子に座って作業を始めた瞬間が描かれている(部下が今まさに
-出現したような演出)。
+その指の動きに合わせて、背景の机に「ちびキャラ(頭身を低くデフォルメした、
+頭が大きく体が小さい可愛らしいスタイル)」の"部下"が一人、ちょうど椅子に座って
+作業を始めた瞬間が描かれている。このちびキャラは、実業家キャラと同じ髪型・
+同じ色のスーツとネクタイを身につけさせ、「本人のデフォルメ版(分身)」だと
+一目で分かるようにする(顔つきを完全に一致させようとせず、色と服装の一致で
+"分身感"を出すのがポイント)。
 ユーザー側キャラは驚いた表情。
 コマの上部に吹き出しでセリフスペースを空けておく。
 漫画・コミック風の線画、01〜06のキャラシリーズと統一感のあるタッチ。
@@ -95,12 +98,16 @@ rows of monitors. On the right, a user character casually making a simple
 request (one hand raised). In the center-left, the entrepreneur/CEO-style
 Claude character (same hairstyle and face as the trainer from draft 03,
 sharp suit, coral/terracotta tie), snapping his fingers. In sync with the
-finger snap, a small "employee" character sharing his exact face is shown
-just sitting down at a desk in the background and immediately starting to
-work, as if he just materialized. The user character has a surprised
-expression. Leave empty speech-bubble space at the top for text to be
-added separately. Manga/comic line art, consistent with the character
-series from drafts 01-06 --ar 4:5 --style anime
+finger snap, a chibi-style (super-deformed, large head, small body, cute
+proportions) miniature "employee" character is shown sitting down at a
+desk in the background, just starting to work. Give the chibi character
+the same hairstyle and the same suit/tie color as the entrepreneur, so it
+reads clearly as his deformed mini-clone -- don't try to match the face
+exactly, let the matching color scheme and outfit carry the "it's him"
+joke instead. The user character has a surprised expression. Leave empty
+speech-bubble space at the top for text to be added separately.
+Manga/comic line art, consistent with the character series from drafts
+01-06 --ar 4:5 --style anime
 ```
 
 ### セリフ案
